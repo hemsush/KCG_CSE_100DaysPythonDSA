@@ -1,0 +1,38 @@
+[
+  {
+    "id": "S01",
+    "name": "Asha",
+    "score": 82,
+    "skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "id": "S02",
+    "name": "Ravi",
+    "score": 65,
+    "skills": [
+      "Python"
+    ]
+  },
+  {
+    "id": "S03",
+    "name": "Meena",
+    "score": 91,
+    "skills": [
+      "SQL",
+      "Python",
+      "Git"
+    ]
+  },
+  {
+    "id": "S04",
+    "name": "Irfan",
+    "score": 76,
+    "skills": [
+      "Python",
+      "Git"
+    ]
+  }
+]

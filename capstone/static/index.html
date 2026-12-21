@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Placement Readiness Portal</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#17324d;background:#edf4f7}*{box-sizing:border-box}body{margin:0}header{background:#17324d;color:white;padding:32px max(5vw,20px)}header p{color:#b9dae0}main{max-width:1100px;margin:24px auto;padding:0 20px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card,section{background:white;border-radius:12px;padding:20px;margin-bottom:18px}.card strong{display:block;font-size:28px;color:#087f8c}label{display:block;font-size:14px;margin:10px 0}input,select,textarea,button{font:inherit;border-radius:6px;padding:9px;border:1px solid #bbcad3}input,select,textarea{width:100%}button{background:#087f8c;color:white;cursor:pointer;border:0;margin:4px 4px 4px 0}button.secondary{background:#425a70}button.danger{background:#9c3244}.formgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 16px}table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}td,th{border-bottom:1px solid #e0e9ed;padding:10px;vertical-align:top}.scroll{overflow:auto}#message{min-height:26px;font-weight:600;white-space:pre-wrap}.muted{color:#526b7b;font-size:14px}a{color:#087f8c}#revisions li{padding:7px}textarea{min-height:70px}@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr}h1{font-size:25px}}
+</style></head><body>
+<header><div class="muted" style="color:#b9dae0">100 DAYS OF PYTHON &amp; DSA</div><h1>Placement Readiness Portal</h1><p>Practise. Document. Review.</p></header>
+<main>
+<p class="muted">Classroom demo with fictional data. No login or user isolation. Summary counts describe the selected records; distinct days are not a consecutive streak.</p>
+<div id="message" role="status" aria-live="polite"></div>
+<div class="grid"><div class="card">Entries<strong id="total">0</strong></div><div class="card">Solved<strong id="solved">0</strong></div><div class="card">Distinct days<strong id="days">0</strong></div><div class="card">Practice minutes<strong id="minutes">0</strong></div></div>
+<section><h2>Add practice</h2><form id="entryForm"><div class="formgrid">
+<label>Student ID<input name="student" required maxlength="40" value="S01"></label>
+<label>Day (1–100)<input name="day" type="number" min="1" max="100" required value="1"></label>
+<label>Topic<input name="topic" required maxlength="60" value="arrays"></label>
+<label>Problem slug<input name="problem" required maxlength="120" placeholder="two-sum"></label>
+<label>Status<select name="status"><option>attempted</option><option>solved</option><option>revised</option></select></label>
+<label>Practice minutes<input name="minutes" type="number" min="0" max="1440" value="30" required></label>
+</div><label>Learning notes<textarea name="notes" maxlength="4000" placeholder="Approach, complexity, edge cases and blocker"></textarea></label><button type="submit">Save practice</button></form></section>
+<section><h2>Practice journal</h2><label>Filter by student ID (blank shows all)<input id="studentFilter" placeholder="S01"></label><button id="applyFilter">Apply filter</button><button id="refresh" class="secondary">Refresh</button><div class="scroll"><table><thead><tr><th>Day / student</th><th>Problem / topic</th><th>Status / minutes</th><th>Notes</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section><h2>Revision queue</h2><p class="muted">Attempted entries first, then revised, then solved; earlier curriculum day breaks ties. This is a sample prioritisation policy.</p><ol id="revisions"></ol></section>
+<section><h2>Topic coverage</h2><ul id="topics"></ul><a href="/docs">Explore the API documentation</a></section>
+</main><script>
+const $=id=>document.getElementById(id);
+function message(text,error=false){$('message').textContent=text;$('message').style.color=error?'#9c3244':'#087f8c'}
+async function api(path,options={}){const response=await fetch(path,options);if(!response.ok){let body;try{body=await response.json()}catch{body={detail:response.statusText}}throw new Error(typeof body.detail==='string'?body.detail:JSON.stringify(body.detail))}return response.status===204?null:response.json()}
+function cell(row,text){const td=document.createElement('td');td.textContent=text;row.appendChild(td);return td}
+async function refresh(){const student=$('studentFilter').value.trim();const query=student?'?student='+encodeURIComponent(student):'';
+ const [entries,summary,revisions]=await Promise.all([api('/api/submissions'+query),api('/api/summary'+query),api('/api/revisions'+query)]);
+ $('total').textContent=summary.total;$('solved').textContent=summary.solved;$('days').textContent=summary.distinct_days;$('minutes').textContent=summary.minutes;
+ $('rows').replaceChildren();for(const entry of entries){const row=document.createElement('tr');cell(row,entry.day+' / '+entry.student);cell(row,entry.problem+' / '+entry.topic);cell(row,entry.status+' / '+entry.minutes);cell(row,entry.notes);const actions=cell(row,'');const select=document.createElement('select');select.setAttribute('aria-label','Status for '+entry.problem);for(const status of ['attempted','solved','revised']){const option=document.createElement('option');option.value=status;option.textContent=status;option.selected=status===entry.status;select.appendChild(option)}select.addEventListener('change',async()=>{try{await api('/api/submissions/'+entry.id,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:select.value})});await refresh();message('Status updated')}catch(error){message(error.message,true)}});actions.appendChild(select);const remove=document.createElement('button');remove.textContent='Delete';remove.className='danger';remove.addEventListener('click',async()=>{if(!confirm('Delete this practice entry?'))return;try{await api('/api/submissions/'+entry.id,{method:'DELETE'});await refresh();message('Entry deleted')}catch(error){message(error.message,true)}});actions.appendChild(remove);$('rows').appendChild(row)}
+ $('revisions').replaceChildren();for(const entry of revisions){const li=document.createElement('li');li.textContent='Day '+entry.day+' · '+entry.problem+' · '+entry.status;$('revisions').appendChild(li)}
+ $('topics').replaceChildren();for(const [topic,count] of Object.entries(summary.by_topic)){const li=document.createElement('li');li.textContent=topic+': '+count;$('topics').appendChild(li)}
+}
+$('entryForm').addEventListener('submit',async event=>{event.preventDefault();const form=new FormData(event.target);const payload=Object.fromEntries(form.entries());payload.day=Number(payload.day);payload.minutes=Number(payload.minutes);try{await api('/api/submissions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});await refresh();message('Practice saved')}catch(error){message(error.message,true)}});
+$('applyFilter').addEventListener('click',()=>refresh().catch(e=>message(e.message,true)));$('refresh').addEventListener('click',()=>refresh().catch(e=>message(e.message,true)));
+refresh().catch(error=>message(error.message,true));
+</script></body></html>
