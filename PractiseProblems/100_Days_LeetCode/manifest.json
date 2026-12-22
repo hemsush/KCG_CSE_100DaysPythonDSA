@@ -1,0 +1,902 @@
+[
+  {
+    "day": 1,
+    "source_day": 1,
+    "problem": "Add Two Integers",
+    "module": "Python Programming Foundations",
+    "focus": "Functions and return values",
+    "url": "https://leetcode.com/problems/add-two-integers/",
+    "path": "01_Python_Programming_Foundations/Day_001_Add_Two_Integers.ipynb"
+  },
+  {
+    "day": 2,
+    "source_day": 2,
+    "problem": "Smallest Even Multiple",
+    "module": "Python Programming Foundations",
+    "focus": "Conditionals",
+    "url": "https://leetcode.com/problems/smallest-even-multiple/",
+    "path": "01_Python_Programming_Foundations/Day_002_Smallest_Even_Multiple.ipynb"
+  },
+  {
+    "day": 3,
+    "source_day": 3,
+    "problem": "Number of Steps to Reduce a Number to Zero",
+    "module": "Python Programming Foundations",
+    "focus": "While loops",
+    "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+    "path": "01_Python_Programming_Foundations/Day_003_Number_of_Steps_to_Reduce_a_Number_to_Zero.ipynb"
+  },
+  {
+    "day": 4,
+    "source_day": 4,
+    "problem": "Fizz Buzz",
+    "module": "Python Programming Foundations",
+    "focus": "Branch order",
+    "url": "https://leetcode.com/problems/fizz-buzz/",
+    "path": "01_Python_Programming_Foundations/Day_004_Fizz_Buzz.ipynb"
+  },
+  {
+    "day": 5,
+    "source_day": 5,
+    "problem": "Subtract the Product and Sum of Digits of an Integer",
+    "module": "Python Programming Foundations",
+    "focus": "Digit processing",
+    "url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+    "path": "01_Python_Programming_Foundations/Day_005_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer.ipynb"
+  },
+  {
+    "day": 6,
+    "source_day": 6,
+    "problem": "Count of Matches in Tournament",
+    "module": "Python Programming Foundations",
+    "focus": "Trace a loop",
+    "url": "https://leetcode.com/problems/count-of-matches-in-tournament/",
+    "path": "01_Python_Programming_Foundations/Day_006_Count_of_Matches_in_Tournament.ipynb"
+  },
+  {
+    "day": 7,
+    "source_day": 7,
+    "problem": "Palindrome Number",
+    "module": "Python Programming Foundations",
+    "focus": "Digits and comparison",
+    "url": "https://leetcode.com/problems/palindrome-number/",
+    "path": "01_Python_Programming_Foundations/Day_007_Palindrome_Number.ipynb"
+  },
+  {
+    "day": 8,
+    "source_day": 8,
+    "problem": "Power of Two",
+    "module": "Python Programming Foundations",
+    "focus": "Repeated division",
+    "url": "https://leetcode.com/problems/power-of-two/",
+    "path": "01_Python_Programming_Foundations/Day_008_Power_of_Two.ipynb"
+  },
+  {
+    "day": 9,
+    "source_day": 9,
+    "problem": "Sqrt(x)",
+    "module": "Python Programming Foundations",
+    "focus": "Integer boundaries; guided challenge",
+    "url": "https://leetcode.com/problems/sqrtx/",
+    "path": "01_Python_Programming_Foundations/Day_009_Sqrt_x.ipynb"
+  },
+  {
+    "day": 10,
+    "source_day": 10,
+    "problem": "Plus One",
+    "module": "Python Programming Foundations",
+    "focus": "Carry handling; guided challenge",
+    "url": "https://leetcode.com/problems/plus-one/",
+    "path": "01_Python_Programming_Foundations/Day_010_Plus_One.ipynb"
+  },
+  {
+    "day": 11,
+    "source_day": 11,
+    "problem": "Running Sum of 1d Array",
+    "module": "Collections and Data Processing",
+    "focus": "Lists",
+    "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+    "path": "02_Collections_and_Data_Processing/Day_011_Running_Sum_of_1d_Array.ipynb"
+  },
+  {
+    "day": 12,
+    "source_day": 12,
+    "problem": "Richest Customer Wealth",
+    "module": "Collections and Data Processing",
+    "focus": "Nested lists",
+    "url": "https://leetcode.com/problems/richest-customer-wealth/",
+    "path": "02_Collections_and_Data_Processing/Day_012_Richest_Customer_Wealth.ipynb"
+  },
+  {
+    "day": 13,
+    "source_day": 13,
+    "problem": "Shuffle the Array",
+    "module": "Collections and Data Processing",
+    "focus": "Indexing",
+    "url": "https://leetcode.com/problems/shuffle-the-array/",
+    "path": "02_Collections_and_Data_Processing/Day_013_Shuffle_the_Array.ipynb"
+  },
+  {
+    "day": 14,
+    "source_day": 14,
+    "problem": "Kids With the Greatest Number of Candies",
+    "module": "Collections and Data Processing",
+    "focus": "Comprehensions",
+    "url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+    "path": "02_Collections_and_Data_Processing/Day_014_Kids_With_the_Greatest_Number_of_Candies.ipynb"
+  },
+  {
+    "day": 15,
+    "source_day": 15,
+    "problem": "Defanging an IP Address",
+    "module": "Collections and Data Processing",
+    "focus": "Strings",
+    "url": "https://leetcode.com/problems/defanging-an-ip-address/",
+    "path": "02_Collections_and_Data_Processing/Day_015_Defanging_an_IP_Address.ipynb"
+  },
+  {
+    "day": 16,
+    "source_day": 16,
+    "problem": "Final Value of Variable After Performing Operations",
+    "module": "Collections and Data Processing",
+    "focus": "Parsing tokens",
+    "url": "https://leetcode.com/problems/final-value-of-variable-after-performing-operations/",
+    "path": "02_Collections_and_Data_Processing/Day_016_Final_Value_of_Variable_After_Performing_Operations.ipynb"
+  },
+  {
+    "day": 17,
+    "source_day": 17,
+    "problem": "Jewels and Stones",
+    "module": "Collections and Data Processing",
+    "focus": "Sets",
+    "url": "https://leetcode.com/problems/jewels-and-stones/",
+    "path": "02_Collections_and_Data_Processing/Day_017_Jewels_and_Stones.ipynb"
+  },
+  {
+    "day": 18,
+    "source_day": 18,
+    "problem": "Roman to Integer",
+    "module": "Collections and Data Processing",
+    "focus": "Dictionary lookup",
+    "url": "https://leetcode.com/problems/roman-to-integer/",
+    "path": "02_Collections_and_Data_Processing/Day_018_Roman_to_Integer.ipynb"
+  },
+  {
+    "day": 19,
+    "source_day": 19,
+    "problem": "Find Words Containing Character",
+    "module": "Collections and Data Processing",
+    "focus": "Enumeration",
+    "url": "https://leetcode.com/problems/find-words-containing-character/",
+    "path": "02_Collections_and_Data_Processing/Day_019_Find_Words_Containing_Character.ipynb"
+  },
+  {
+    "day": 20,
+    "source_day": 20,
+    "problem": "Number of Good Pairs",
+    "module": "Collections and Data Processing",
+    "focus": "Frequency counting",
+    "url": "https://leetcode.com/problems/number-of-good-pairs/",
+    "path": "02_Collections_and_Data_Processing/Day_020_Number_of_Good_Pairs.ipynb"
+  },
+  {
+    "day": 21,
+    "source_day": 21,
+    "problem": "Two Sum",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Complement map",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_021_Two_Sum.ipynb"
+  },
+  {
+    "day": 22,
+    "source_day": 22,
+    "problem": "Contains Duplicate",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Set membership",
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_022_Contains_Duplicate.ipynb"
+  },
+  {
+    "day": 23,
+    "source_day": 23,
+    "problem": "Valid Anagram",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Frequency map",
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_023_Valid_Anagram.ipynb"
+  },
+  {
+    "day": 24,
+    "source_day": 24,
+    "problem": "Majority Element",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Counting",
+    "url": "https://leetcode.com/problems/majority-element/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_024_Majority_Element.ipynb"
+  },
+  {
+    "day": 25,
+    "source_day": 25,
+    "problem": "Single Number",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "XOR invariant",
+    "url": "https://leetcode.com/problems/single-number/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_025_Single_Number.ipynb"
+  },
+  {
+    "day": 26,
+    "source_day": 26,
+    "problem": "Missing Number",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Sum or XOR",
+    "url": "https://leetcode.com/problems/missing-number/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_026_Missing_Number.ipynb"
+  },
+  {
+    "day": 27,
+    "source_day": 27,
+    "problem": "Intersection of Two Arrays",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Set intersection",
+    "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_027_Intersection_of_Two_Arrays.ipynb"
+  },
+  {
+    "day": 28,
+    "source_day": 28,
+    "problem": "Range Sum Query - Immutable",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Prefix sums",
+    "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_028_Range_Sum_Query_Immutable.ipynb"
+  },
+  {
+    "day": 29,
+    "source_day": 29,
+    "problem": "Find Pivot Index",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Running sums",
+    "url": "https://leetcode.com/problems/find-pivot-index/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_029_Find_Pivot_Index.ipynb"
+  },
+  {
+    "day": 30,
+    "source_day": 30,
+    "problem": "Subarray Sum Equals K",
+    "module": "Algorithm Analysis Arrays and Hashing",
+    "focus": "Prefix-frequency challenge",
+    "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "path": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_030_Subarray_Sum_Equals_K.ipynb"
+  },
+  {
+    "day": 31,
+    "source_day": 31,
+    "problem": "Binary Search",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Sorted lookup",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_031_Binary_Search.ipynb"
+  },
+  {
+    "day": 32,
+    "source_day": 32,
+    "problem": "Search Insert Position",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Lower bound",
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_032_Search_Insert_Position.ipynb"
+  },
+  {
+    "day": 33,
+    "source_day": 33,
+    "problem": "First Bad Version",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Monotonic predicate; platform API",
+    "url": "https://leetcode.com/problems/first-bad-version/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_033_First_Bad_Version.ipynb"
+  },
+  {
+    "day": 34,
+    "source_day": 34,
+    "problem": "Merge Sorted Array",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Backward pointers",
+    "url": "https://leetcode.com/problems/merge-sorted-array/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_034_Merge_Sorted_Array.ipynb"
+  },
+  {
+    "day": 35,
+    "source_day": 35,
+    "problem": "Move Zeroes",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Write pointer",
+    "url": "https://leetcode.com/problems/move-zeroes/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_035_Move_Zeroes.ipynb"
+  },
+  {
+    "day": 36,
+    "source_day": 36,
+    "problem": "Valid Palindrome",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Two pointers",
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_036_Valid_Palindrome.ipynb"
+  },
+  {
+    "day": 37,
+    "source_day": 37,
+    "problem": "Squares of a Sorted Array",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Opposite ends",
+    "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_037_Squares_of_a_Sorted_Array.ipynb"
+  },
+  {
+    "day": 38,
+    "source_day": 38,
+    "problem": "Best Time to Buy and Sell Stock",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Running minimum",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_038_Best_Time_to_Buy_and_Sell_Stock.ipynb"
+  },
+  {
+    "day": 39,
+    "source_day": 39,
+    "problem": "Maximum Average Subarray I",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Fixed window",
+    "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_039_Maximum_Average_Subarray_I.ipynb"
+  },
+  {
+    "day": 40,
+    "source_day": 40,
+    "problem": "Longest Substring Without Repeating Characters",
+    "module": "Searching Sorting and Array Patterns",
+    "focus": "Variable window",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "path": "04_Searching_Sorting_and_Array_Patterns/Day_040_Longest_Substring_Without_Repeating_Characters.ipynb"
+  },
+  {
+    "day": 41,
+    "source_day": 41,
+    "problem": "Reverse Linked List",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Pointer updates",
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_041_Reverse_Linked_List.ipynb"
+  },
+  {
+    "day": 42,
+    "source_day": 42,
+    "problem": "Middle of the Linked List",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Fast and slow pointers",
+    "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_042_Middle_of_the_Linked_List.ipynb"
+  },
+  {
+    "day": 43,
+    "source_day": 43,
+    "problem": "Merge Two Sorted Lists",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Linked merge",
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_043_Merge_Two_Sorted_Lists.ipynb"
+  },
+  {
+    "day": 44,
+    "source_day": 44,
+    "problem": "Linked List Cycle",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Cycle detection",
+    "url": "https://leetcode.com/problems/linked-list-cycle/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_044_Linked_List_Cycle.ipynb"
+  },
+  {
+    "day": 45,
+    "source_day": 45,
+    "problem": "Remove Linked List Elements",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Sentinel node",
+    "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_045_Remove_Linked_List_Elements.ipynb"
+  },
+  {
+    "day": 46,
+    "source_day": 46,
+    "problem": "Valid Parentheses",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Stack",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_046_Valid_Parentheses.ipynb"
+  },
+  {
+    "day": 47,
+    "source_day": 47,
+    "problem": "Implement Queue using Stacks",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Amortized analysis",
+    "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_047_Implement_Queue_using_Stacks.ipynb"
+  },
+  {
+    "day": 48,
+    "source_day": 48,
+    "problem": "Implement Stack using Queues",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Queue operations",
+    "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_048_Implement_Stack_using_Queues.ipynb"
+  },
+  {
+    "day": 49,
+    "source_day": 49,
+    "problem": "Min Stack",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Augmented stack",
+    "url": "https://leetcode.com/problems/min-stack/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_049_Min_Stack.ipynb"
+  },
+  {
+    "day": 50,
+    "source_day": 50,
+    "problem": "Daily Temperatures",
+    "module": "Linked Lists Stacks and Queues",
+    "focus": "Monotonic stack challenge",
+    "url": "https://leetcode.com/problems/daily-temperatures/",
+    "path": "05_Linked_Lists_Stacks_and_Queues/Day_050_Daily_Temperatures.ipynb"
+  },
+  {
+    "day": 51,
+    "source_day": 51,
+    "problem": "Fibonacci Number",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Recursive structure; avoid exponential version at scale",
+    "url": "https://leetcode.com/problems/fibonacci-number/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_051_Fibonacci_Number.ipynb"
+  },
+  {
+    "day": 52,
+    "source_day": 52,
+    "problem": "Subsets",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Backtracking",
+    "url": "https://leetcode.com/problems/subsets/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_052_Subsets.ipynb"
+  },
+  {
+    "day": 53,
+    "source_day": 53,
+    "problem": "Permutations",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Choose/explore/unchoose",
+    "url": "https://leetcode.com/problems/permutations/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_053_Permutations.ipynb"
+  },
+  {
+    "day": 54,
+    "source_day": 54,
+    "problem": "Maximum Depth of Binary Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Recursive height",
+    "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_054_Maximum_Depth_of_Binary_Tree.ipynb"
+  },
+  {
+    "day": 55,
+    "source_day": 55,
+    "problem": "Binary Tree Inorder Traversal",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Traversal",
+    "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_055_Binary_Tree_Inorder_Traversal.ipynb"
+  },
+  {
+    "day": 56,
+    "source_day": 56,
+    "problem": "Invert Binary Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Recursive transformation",
+    "url": "https://leetcode.com/problems/invert-binary-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_056_Invert_Binary_Tree.ipynb"
+  },
+  {
+    "day": 57,
+    "source_day": 57,
+    "problem": "Same Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Paired recursion",
+    "url": "https://leetcode.com/problems/same-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_057_Same_Tree.ipynb"
+  },
+  {
+    "day": 58,
+    "source_day": 58,
+    "problem": "Symmetric Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Mirror reasoning",
+    "url": "https://leetcode.com/problems/symmetric-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_058_Symmetric_Tree.ipynb"
+  },
+  {
+    "day": 59,
+    "source_day": 59,
+    "problem": "Search in a Binary Search Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "BST order",
+    "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_059_Search_in_a_Binary_Search_Tree.ipynb"
+  },
+  {
+    "day": 60,
+    "source_day": 60,
+    "problem": "Validate Binary Search Tree",
+    "module": "Recursion Backtracking and Trees",
+    "focus": "Global bounds",
+    "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "path": "06_Recursion_Backtracking_and_Trees/Day_060_Validate_Binary_Search_Tree.ipynb"
+  },
+  {
+    "day": 61,
+    "source_day": 61,
+    "problem": "Kth Largest Element in a Stream",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Min-heap",
+    "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_061_Kth_Largest_Element_in_a_Stream.ipynb"
+  },
+  {
+    "day": 62,
+    "source_day": 62,
+    "problem": "Last Stone Weight",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Max-heap via negation",
+    "url": "https://leetcode.com/problems/last-stone-weight/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_062_Last_Stone_Weight.ipynb"
+  },
+  {
+    "day": 63,
+    "source_day": 63,
+    "problem": "Kth Largest Element in an Array",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Top-k",
+    "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_063_Kth_Largest_Element_in_an_Array.ipynb"
+  },
+  {
+    "day": 64,
+    "source_day": 64,
+    "problem": "Find if Path Exists in Graph",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Reachability",
+    "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_064_Find_if_Path_Exists_in_Graph.ipynb"
+  },
+  {
+    "day": 65,
+    "source_day": 65,
+    "problem": "Flood Fill",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Grid traversal",
+    "url": "https://leetcode.com/problems/flood-fill/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_065_Flood_Fill.ipynb"
+  },
+  {
+    "day": 66,
+    "source_day": 66,
+    "problem": "Number of Islands",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Connected components",
+    "url": "https://leetcode.com/problems/number-of-islands/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_066_Number_of_Islands.ipynb"
+  },
+  {
+    "day": 67,
+    "source_day": 67,
+    "problem": "Clone Graph",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Visited-node map",
+    "url": "https://leetcode.com/problems/clone-graph/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_067_Clone_Graph.ipynb"
+  },
+  {
+    "day": 68,
+    "source_day": 68,
+    "problem": "Course Schedule",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Directed cycle detection",
+    "url": "https://leetcode.com/problems/course-schedule/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_068_Course_Schedule.ipynb"
+  },
+  {
+    "day": 69,
+    "source_day": 69,
+    "problem": "Course Schedule II",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Topological order",
+    "url": "https://leetcode.com/problems/course-schedule-ii/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_069_Course_Schedule_II.ipynb"
+  },
+  {
+    "day": 70,
+    "source_day": 70,
+    "problem": "Rotting Oranges",
+    "module": "Heaps Graphs and Dependencies",
+    "focus": "Multi-source BFS challenge",
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "path": "07_Heaps_Graphs_and_Dependencies/Day_070_Rotting_Oranges.ipynb"
+  },
+  {
+    "day": 71,
+    "source_day": 71,
+    "problem": "Assign Cookies",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Greedy matching",
+    "url": "https://leetcode.com/problems/assign-cookies/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_071_Assign_Cookies.ipynb"
+  },
+  {
+    "day": 72,
+    "source_day": 72,
+    "problem": "Lemonade Change",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Greedy local choice",
+    "url": "https://leetcode.com/problems/lemonade-change/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_072_Lemonade_Change.ipynb"
+  },
+  {
+    "day": 73,
+    "source_day": 73,
+    "problem": "Maximum Subarray",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Kadane recurrence",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_073_Maximum_Subarray.ipynb"
+  },
+  {
+    "day": 74,
+    "source_day": 74,
+    "problem": "Climbing Stairs",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "1D DP",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_074_Climbing_Stairs.ipynb"
+  },
+  {
+    "day": 75,
+    "source_day": 75,
+    "problem": "Min Cost Climbing Stairs",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "State and transition",
+    "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_075_Min_Cost_Climbing_Stairs.ipynb"
+  },
+  {
+    "day": 76,
+    "source_day": 76,
+    "problem": "House Robber",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Choose or skip",
+    "url": "https://leetcode.com/problems/house-robber/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_076_House_Robber.ipynb"
+  },
+  {
+    "day": 77,
+    "source_day": 77,
+    "problem": "Coin Change",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Unbounded DP",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_077_Coin_Change.ipynb"
+  },
+  {
+    "day": 78,
+    "source_day": 78,
+    "problem": "Unique Paths",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "2D DP",
+    "url": "https://leetcode.com/problems/unique-paths/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_078_Unique_Paths.ipynb"
+  },
+  {
+    "day": 79,
+    "source_day": 79,
+    "problem": "Longest Common Subsequence",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "Two-sequence DP challenge",
+    "url": "https://leetcode.com/problems/longest-common-subsequence/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_079_Longest_Common_Subsequence.ipynb"
+  },
+  {
+    "day": 80,
+    "source_day": 80,
+    "problem": "Partition Equal Subset Sum",
+    "module": "Greedy Methods and Dynamic Programming",
+    "focus": "0/1 subset DP challenge",
+    "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "path": "08_Greedy_Methods_and_Dynamic_Programming/Day_080_Partition_Equal_Subset_Sum.ipynb"
+  },
+  {
+    "day": 81,
+    "source_day": 21,
+    "problem": "Two Sum",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: explain complement invariant",
+    "url": "https://leetcode.com/problems/two-sum/",
+    "path": "09_Backend_and_Database_Engineering/Day_081_Two_Sum.ipynb"
+  },
+  {
+    "day": 82,
+    "source_day": 23,
+    "problem": "Valid Anagram",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: validate frequency map",
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "path": "09_Backend_and_Database_Engineering/Day_082_Valid_Anagram.ipynb"
+  },
+  {
+    "day": 83,
+    "source_day": 31,
+    "problem": "Binary Search",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: lower-bound contract",
+    "url": "https://leetcode.com/problems/binary-search/",
+    "path": "09_Backend_and_Database_Engineering/Day_083_Binary_Search.ipynb"
+  },
+  {
+    "day": 84,
+    "source_day": 46,
+    "problem": "Valid Parentheses",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: malformed input",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "path": "09_Backend_and_Database_Engineering/Day_084_Valid_Parentheses.ipynb"
+  },
+  {
+    "day": 85,
+    "source_day": 41,
+    "problem": "Reverse Linked List",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: mutation contract",
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "path": "09_Backend_and_Database_Engineering/Day_085_Reverse_Linked_List.ipynb"
+  },
+  {
+    "day": 86,
+    "source_day": 54,
+    "problem": "Maximum Depth of Binary Tree",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: base cases",
+    "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "path": "09_Backend_and_Database_Engineering/Day_086_Maximum_Depth_of_Binary_Tree.ipynb"
+  },
+  {
+    "day": 87,
+    "source_day": 64,
+    "problem": "Find if Path Exists in Graph",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: visited state",
+    "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+    "path": "09_Backend_and_Database_Engineering/Day_087_Find_if_Path_Exists_in_Graph.ipynb"
+  },
+  {
+    "day": 88,
+    "source_day": 74,
+    "problem": "Climbing Stairs",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: tabulation",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "path": "09_Backend_and_Database_Engineering/Day_088_Climbing_Stairs.ipynb"
+  },
+  {
+    "day": 89,
+    "source_day": 76,
+    "problem": "House Robber",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: rolling state",
+    "url": "https://leetcode.com/problems/house-robber/",
+    "path": "09_Backend_and_Database_Engineering/Day_089_House_Robber.ipynb"
+  },
+  {
+    "day": 90,
+    "source_day": 77,
+    "problem": "Coin Change",
+    "module": "Backend and Database Engineering",
+    "focus": "Review: unreachable state",
+    "url": "https://leetcode.com/problems/coin-change/",
+    "path": "09_Backend_and_Database_Engineering/Day_090_Coin_Change.ipynb"
+  },
+  {
+    "day": 91,
+    "source_day": 22,
+    "problem": "Contains Duplicate",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: duplicate submission keys",
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "path": "10_Application_Integration_and_Delivery/Day_091_Contains_Duplicate.ipynb"
+  },
+  {
+    "day": 92,
+    "source_day": 28,
+    "problem": "Range Sum Query - Immutable",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: reporting ranges",
+    "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "path": "10_Application_Integration_and_Delivery/Day_092_Range_Sum_Query_Immutable.ipynb"
+  },
+  {
+    "day": 93,
+    "source_day": 40,
+    "problem": "Longest Substring Without Repeating Characters",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: window invariant",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "path": "10_Application_Integration_and_Delivery/Day_093_Longest_Substring_Without_Repeating_Characters.ipynb"
+  },
+  {
+    "day": 94,
+    "source_day": 50,
+    "problem": "Daily Temperatures",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: monotonic stack",
+    "url": "https://leetcode.com/problems/daily-temperatures/",
+    "path": "10_Application_Integration_and_Delivery/Day_094_Daily_Temperatures.ipynb"
+  },
+  {
+    "day": 95,
+    "source_day": 55,
+    "problem": "Binary Tree Inorder Traversal",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: iterative traversal",
+    "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "path": "10_Application_Integration_and_Delivery/Day_095_Binary_Tree_Inorder_Traversal.ipynb"
+  },
+  {
+    "day": 96,
+    "source_day": 68,
+    "problem": "Course Schedule",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: cyclic prerequisites",
+    "url": "https://leetcode.com/problems/course-schedule/",
+    "path": "10_Application_Integration_and_Delivery/Day_096_Course_Schedule.ipynb"
+  },
+  {
+    "day": 97,
+    "source_day": 63,
+    "problem": "Kth Largest Element in an Array",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: revision priorities",
+    "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "path": "10_Application_Integration_and_Delivery/Day_097_Kth_Largest_Element_in_an_Array.ipynb"
+  },
+  {
+    "day": 98,
+    "source_day": 78,
+    "problem": "Unique Paths",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: state table",
+    "url": "https://leetcode.com/problems/unique-paths/",
+    "path": "10_Application_Integration_and_Delivery/Day_098_Unique_Paths.ipynb"
+  },
+  {
+    "day": 99,
+    "source_day": 80,
+    "problem": "Partition Equal Subset Sum",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: 0/1 selection",
+    "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "path": "10_Application_Integration_and_Delivery/Day_099_Partition_Equal_Subset_Sum.ipynb"
+  },
+  {
+    "day": 100,
+    "source_day": 73,
+    "problem": "Maximum Subarray",
+    "module": "Application Integration and Delivery",
+    "focus": "Review: recurrence and edge cases",
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "path": "10_Application_Integration_and_Delivery/Day_100_Maximum_Subarray.ipynb"
+  }
+]

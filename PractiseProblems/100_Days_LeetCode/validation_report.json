@@ -1,0 +1,510 @@
+{
+  "notebooks": 100,
+  "passed": 100,
+  "failed": 0,
+  "code_cells": 537,
+  "method": "Each notebook code cell compiled and executed in order in an isolated Python process; reference assertions enabled; intentional practice TODOs not tested. No LeetCode judge submissions.",
+  "results": [
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_001_Add_Two_Integers.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_002_Smallest_Even_Multiple.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_003_Number_of_Steps_to_Reduce_a_Number_to_Zero.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_004_Fizz_Buzz.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_005_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_006_Count_of_Matches_in_Tournament.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_007_Palindrome_Number.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_008_Power_of_Two.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_009_Sqrt_x.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "01_Python_Programming_Foundations/Day_010_Plus_One.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_011_Running_Sum_of_1d_Array.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_012_Richest_Customer_Wealth.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_013_Shuffle_the_Array.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_014_Kids_With_the_Greatest_Number_of_Candies.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_015_Defanging_an_IP_Address.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_016_Final_Value_of_Variable_After_Performing_Operations.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_017_Jewels_and_Stones.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_018_Roman_to_Integer.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_019_Find_Words_Containing_Character.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "02_Collections_and_Data_Processing/Day_020_Number_of_Good_Pairs.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_021_Two_Sum.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_022_Contains_Duplicate.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_023_Valid_Anagram.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_024_Majority_Element.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_025_Single_Number.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_026_Missing_Number.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_027_Intersection_of_Two_Arrays.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_028_Range_Sum_Query_Immutable.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_029_Find_Pivot_Index.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "03_Algorithm_Analysis_Arrays_and_Hashing/Day_030_Subarray_Sum_Equals_K.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_031_Binary_Search.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_032_Search_Insert_Position.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_033_First_Bad_Version.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_034_Merge_Sorted_Array.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_035_Move_Zeroes.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_036_Valid_Palindrome.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_037_Squares_of_a_Sorted_Array.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_038_Best_Time_to_Buy_and_Sell_Stock.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_039_Maximum_Average_Subarray_I.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "04_Searching_Sorting_and_Array_Patterns/Day_040_Longest_Substring_Without_Repeating_Characters.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_041_Reverse_Linked_List.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_042_Middle_of_the_Linked_List.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_043_Merge_Two_Sorted_Lists.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_044_Linked_List_Cycle.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_045_Remove_Linked_List_Elements.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_046_Valid_Parentheses.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_047_Implement_Queue_using_Stacks.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_048_Implement_Stack_using_Queues.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_049_Min_Stack.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "05_Linked_Lists_Stacks_and_Queues/Day_050_Daily_Temperatures.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_051_Fibonacci_Number.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_052_Subsets.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_053_Permutations.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_054_Maximum_Depth_of_Binary_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_055_Binary_Tree_Inorder_Traversal.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_056_Invert_Binary_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_057_Same_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_058_Symmetric_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_059_Search_in_a_Binary_Search_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "06_Recursion_Backtracking_and_Trees/Day_060_Validate_Binary_Search_Tree.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_061_Kth_Largest_Element_in_a_Stream.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_062_Last_Stone_Weight.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_063_Kth_Largest_Element_in_an_Array.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_064_Find_if_Path_Exists_in_Graph.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_065_Flood_Fill.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_066_Number_of_Islands.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_067_Clone_Graph.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_068_Course_Schedule.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_069_Course_Schedule_II.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "07_Heaps_Graphs_and_Dependencies/Day_070_Rotting_Oranges.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_071_Assign_Cookies.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_072_Lemonade_Change.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_073_Maximum_Subarray.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_074_Climbing_Stairs.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_075_Min_Cost_Climbing_Stairs.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_076_House_Robber.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_077_Coin_Change.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_078_Unique_Paths.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_079_Longest_Common_Subsequence.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "08_Greedy_Methods_and_Dynamic_Programming/Day_080_Partition_Equal_Subset_Sum.ipynb",
+      "code_cells": 5,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_081_Two_Sum.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_082_Valid_Anagram.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_083_Binary_Search.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_084_Valid_Parentheses.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_085_Reverse_Linked_List.ipynb",
+      "code_cells": 7,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_086_Maximum_Depth_of_Binary_Tree.ipynb",
+      "code_cells": 7,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_087_Find_if_Path_Exists_in_Graph.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_088_Climbing_Stairs.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_089_House_Robber.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "09_Backend_and_Database_Engineering/Day_090_Coin_Change.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_091_Contains_Duplicate.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_092_Range_Sum_Query_Immutable.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_093_Longest_Substring_Without_Repeating_Characters.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_094_Daily_Temperatures.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_095_Binary_Tree_Inorder_Traversal.ipynb",
+      "code_cells": 7,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_096_Course_Schedule.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_097_Kth_Largest_Element_in_an_Array.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_098_Unique_Paths.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_099_Partition_Equal_Subset_Sum.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    },
+    {
+      "notebook": "10_Application_Integration_and_Delivery/Day_100_Maximum_Subarray.ipynb",
+      "code_cells": 6,
+      "status": "passed"
+    }
+  ],
+  "jupyter_schema": "All 100 notebooks validated with nbformat.validate"
+}
