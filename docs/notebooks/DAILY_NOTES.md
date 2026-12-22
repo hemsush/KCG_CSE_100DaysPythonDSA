@@ -1,0 +1,11 @@
+# Day XXX — Topic
+- Problem link:
+- Status: attempted / solved / revised
+- Minutes:
+- Approach and invariant:
+- Time complexity:
+- Space complexity:
+- Edge cases:
+- Blocker or mistake:
+- What changed after review:
+- Revision date:

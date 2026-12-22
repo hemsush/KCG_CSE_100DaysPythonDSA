@@ -1,0 +1,38 @@
+{
+  "id": "kcg-2026-27",
+  "name": "KCG 2026\u201327",
+  "start": "2026-12-21",
+  "coordinator": "Staff coordinator",
+  "teams": [
+    {
+      "name": "Team Python",
+      "captain": "Not assigned",
+      "members": []
+    },
+    {
+      "name": "Team Lambda",
+      "captain": "Not assigned",
+      "members": []
+    },
+    {
+      "name": "Team Byte",
+      "captain": "Not assigned",
+      "members": []
+    },
+    {
+      "name": "Team Stack",
+      "captain": "Not assigned",
+      "members": []
+    },
+    {
+      "name": "Team Algo",
+      "captain": "Not assigned",
+      "members": []
+    },
+    {
+      "name": "Team Genesis",
+      "captain": "Not assigned",
+      "members": []
+    }
+  ]
+}
