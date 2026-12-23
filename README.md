@@ -2,6 +2,10 @@ Check the website - https://hemsush.github.io/KCG_CSE_100DaysPythonDSA/
 
 Youtube - https://www.youtube.com/@hemamalininithyanandam5034/videos
 
+100 problems - https://github.com/hemsush/KCG_CSE_100DaysPythonDSA/tree/main/LeetcodeProblemsPlanner
+
+solutions - https://github.com/hemsush/KCG_CSE_100DaysPythonDSA/tree/main/PractiseProblems/100_Days_LeetCode
+
 # KCG_CSE_100DaysPythonDSA
 Repo for students 100 day program - 2026-2027
 
