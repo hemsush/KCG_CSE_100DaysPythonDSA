@@ -2,6 +2,7 @@ Check the website - https://hemsush.github.io/KCG_CSE_100DaysPythonDSA/
 
 # KCG_CSE_100DaysPythonDSA
 Repo for students 100 day program - 2026-2027
+
 python foundations, 
 OOPS
 Collections
