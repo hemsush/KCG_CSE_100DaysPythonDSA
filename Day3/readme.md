@@ -1,5 +1,9 @@
-Day 3 full Recording
+Day 3 
+
+Session - https://youtu.be/SH-1KYGhHUo
+
 PyCharm Debugger - https://www.youtube.com/watch?v=Sayyut49IhU
+
 VS Code Debugger - https://www.youtube.com/watch?v=06eQ41TuJRs (AI too)
 
 
